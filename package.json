@@ -4,8 +4,8 @@
   "private": true,
   "description": "A project to teach people how to do their first pull request",
   "scripts": {
-    "start": "eleventy --serve",
-    "build": "eleventy",
+    "start": "node init && eleventy --serve",
+    "build": "node init && eleventy",
     "test": "jest"
   },
   "repository": {
