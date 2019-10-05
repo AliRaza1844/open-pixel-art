@@ -4,8 +4,8 @@
   "private": true,
   "description": "A project to teach people how to do their first pull request",
   "scripts": {
-    "start": "eleventy --serve",
-    "build": "eleventy",
+    "start": "node init && eleventy --serve",
+    "build": "node init && eleventy",
     "format:json": "node tasks/sortPixels.js",
     "prettier": "prettier --write \"**/*.js\"",
     "pretest": "run-s format:json prettier",
