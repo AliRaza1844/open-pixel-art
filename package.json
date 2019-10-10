@@ -5,8 +5,8 @@
   "description": "A project to teach people how to do their first pull request",
   "scripts": {
     "lint-staged": "lint-staged",
-    "start": "eleventy --serve",
-    "build": "eleventy",
+    "start": "node init && eleventy --serve",
+    "build": "node init && eleventy",
     "prettier": "prettier --write \"**/*.js\"",
     "test": "jest"
   },
